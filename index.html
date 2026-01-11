@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>weather</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="utility.css" />
+  </head>
+  <body>
+    
+    <div class="container flex justy align">
+      <div class="card radius">
+        <div class="upper flex">
+          <div class="searchbar-cont">
+            <input type="text" placeholder="Search city" class="searchbar" value="">
+          </div>
+          <div class="search radius flex justy align">
+            <img src="search.svg" alt="" />
+          </div>
+        </div>
+        <div class="middle flex justy align">
+          <img class="invert" src="clear.svg" alt="" />
+          <div class="temperature flex align c-w">22°</div>
+          <div class="location c-w">bulandshahr</div>
+        </div>
+        <div class="lower flex">
+          <div class="humidity flex align">
+            <img class="invert" src="humid.svg" alt="" />
+            <div class="i-side">
+              <div class="l-u c-w">53%</div>
+              <div class="l-b c-w">Humidity</div>
+            </div>
+          </div>
+          <div class="wind flex align">
+            <img class="invert" src="wind.png" alt="" />
+            <div class="i-side">
+              <div class="l-u c-w">5.66 km/h</div>
+              <div class="l-b c-w">Wind speed</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
